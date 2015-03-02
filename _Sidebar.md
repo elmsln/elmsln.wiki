@@ -1,0 +1,1 @@
+[Take a spin in Vagrant](https://github.com/btopro/elmsln-vagrant)
