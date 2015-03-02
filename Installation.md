@@ -1,0 +1,1 @@
+https://github.com/btopro/elmsln/blob/master/INSTALL.txt has the latest documentation on installing ELMSLN
