@@ -1,4 +1,4 @@
-Common developer questions are being added here as a catch all currently.
+Common developer questions are being added here as a catch all currently. If you have any [please check the issue queue](https://github.com/btopro/elmsln/issues) or [create a new issue](https://github.com/btopro/elmsln/issues/new) and the community will get back to you asap.
 
 ## From the issue queue
 * [Adding new modules](https://github.com/btopro/elmsln/issues/49)
