@@ -1,4 +1,4 @@
-## Q. Why doesn’t this look like Drupal?
+## Why doesn’t this look like Drupal?
 
 Because it’s Drupal and other packages setup in an optimal format for a network of deployed distributions. This is Drupal, we assure you. Everything is still done in a completely core compliant way, it's just structured to maximize needed efficiencies of a heavily networked ecosystem (as well as being able to support low-resource environments). The packaging deployment methodology is referred to as Galaxy as it's for managing a distribution, of distributions.
 
