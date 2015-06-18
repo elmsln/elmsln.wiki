@@ -1,0 +1,29 @@
+### Front-end development stack - Setting Up Foundation Access Theme:
+1. Install dependencies
+  * Git
+  * Node
+  * Npm
+  * SASS
+  * Grunt
+  * Bower
+2. `git clone https://github.com/elmsln/elmsln.git`
+3. `cd elmsln`
+4. `cd core/dslmcode/shared/drupal-7.x/themes/elmsln_contrib/foundation_access/`
+4. `npm install`
+5. `bower install`
+6. `grunt`
+
+**Note:** to work on the templates of the various sub-themes, navigate to `elmsln/core/dslmcode/profiles/...`
+As of now, due to the Zurb Foundation breakpoints mixins being compiled in Foundation Access, all theme css is handled in the Foundation Access theme, and templates (IE - page.tpl.php) are modified in the individual service sub-themes. Perhaps a better workflow can be figured out to distribute the css in a more efficient manner.
+
+### Viewing a theme in a browser
+
+1. `cd elmsln`
+2. `vagrant up`
+3. To see the various themes in use: (combination of **foundation_access** and **SERVICE_foundation_access themes**)
+  * CIS: `online.elmsln.local`
+  * Course (MOOC) `courses.elmsln.local/COURSENAMEHERE`
+  * Media `media.elmsln.local`
+
+### Commit and Pull Request Instructions
+@btopro needs to modify this section :)
