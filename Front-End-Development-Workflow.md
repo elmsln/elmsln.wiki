@@ -1,4 +1,4 @@
-### Front-end development stack - Setting Up Foundation Access Theme:
+### Front-end Development - Setting Up Foundation Access Theme:
 1. Install dependencies
   * Git
   * Node
