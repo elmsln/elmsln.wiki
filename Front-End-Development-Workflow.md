@@ -12,7 +12,7 @@
 5. `npm install`
 6. `bower install`
 7. `grunt`
-8. Pull theme directory  into SublimeText
+8. Work from Foundation Access theme directory in SublimeText
 9. SFTP grunt-compiled theme CSS, icons, or [template].tpl.php files into vagrant to make changes
 
 **Note:** to work on the templates of the various sub-themes, navigate to `elmsln/core/dslmcode/profiles/...`
