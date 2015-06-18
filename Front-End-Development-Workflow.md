@@ -9,10 +9,11 @@
 2. `git clone https://github.com/elmsln/elmsln.git`
 3. `cd elmsln`
 4. `cd core/dslmcode/shared/drupal-7.x/themes/elmsln_contrib/foundation_access/`
-4. `npm install`
-5. `bower install`
-6. `grunt`
-
+5. `npm install`
+6. `bower install`
+7. `grunt`
+8. Pull theme directory  into SublimeText
+9. SFTP grunt-compiled theme CSS, icons, or [template].tpl.php files into vagrant to make changes
 **Note:** to work on the templates of the various sub-themes, navigate to `elmsln/core/dslmcode/profiles/...`
 As of now, due to the Zurb Foundation breakpoints mixins being compiled in Foundation Access, all theme css is handled in the Foundation Access theme, and templates (IE - page.tpl.php) are modified in the individual service sub-themes. Perhaps a better workflow can be figured out to distribute the css in a more efficient manner.
 
