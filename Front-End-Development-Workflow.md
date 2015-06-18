@@ -17,7 +17,7 @@
 10. To make template changes to a sub-theme, you must also sftp the desired sub-theme's .tpl files into vagrant
 
 **Note:** to work on the templates of the various sub-themes, navigate to `elmsln/core/dslmcode/profiles/...`
-As of now, due to the Zurb Foundation breakpoints mixins being compiled in Foundation Access, all theme css is handled in the Foundation Access theme, and templates (IE - page.tpl.php) are modified in the individual service sub-themes. Perhaps a better workflow can be figured out to distribute the css in a more efficient manner.
+As of now, due to the Zurb Foundation breakpoints mixins being compiled in Foundation Access, all theme CSS is handled in the Foundation Access theme, and templates (IE - page.tpl.php) are modified in the individual service sub-themes. Compiling SASS in a sub-theme and uploading the CSS would double the amount of CSS loaded for each theme and would override Foundation Access styles back to stock Zurb Foundation. Perhaps a better workflow can be figured out to distribute the css in a more efficient manner.
 
 ### Viewing a theme in a browser
 
