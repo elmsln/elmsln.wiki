@@ -23,6 +23,7 @@ This is a Vagrant profile for installing a fully functioning [ELMS Learning Netw
 10.0.18.55      blog.elmsln.local
 10.0.18.55      comply.elmsln.local
 10.0.18.55      discuss.elmsln.local
+10.0.18.55      inbox.elmsln.local
 
 # backend webservices addresses
 10.0.18.55      data-courses.elmsln.local
@@ -33,6 +34,7 @@ This is a Vagrant profile for installing a fully functioning [ELMS Learning Netw
 10.0.18.55      data-blog.elmsln.local
 10.0.18.55      data-comply.elmsln.local
 10.0.18.55      data-discuss.elmsln.local
+10.0.18.55      data-inbox.elmsln.local
 ```
 
 ###Spin up the vagrant instance
