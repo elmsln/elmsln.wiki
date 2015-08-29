@@ -2,5 +2,5 @@
 |:-----------:|:---------------------|
 |CIS| Course Information System      |
 |CLE| ...                            |
-|ECD| ...                            |
 |CPR| ...                            |
+|ECD| ...                            |
