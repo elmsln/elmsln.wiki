@@ -1,4 +1,4 @@
-| Acronym     |      Word            |      Details      |
+| Acronym     |      Meaning         |      Details      |
 |:-----------:|:---------------------|-------------------|
 |CIS| Course Information System      |                   |
 |CLE| Collaborative Learning Environment|                |
